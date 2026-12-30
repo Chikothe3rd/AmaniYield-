@@ -1,0 +1,49 @@
+:root { --ink: #12402f; --leaf: #2c7a4b; --maize: #f4bf1b; --sky: #dceef6; --dry: #b3341f; --water: #1c6ea4; font: 17px/1.55 Andika, sans-serif; color: var(--ink); background: #fff; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+h1 { font-size: clamp(2.1rem, 5vw, 3.5rem); line-height: 1.12; margin: .3em 0 .5em; max-width: 13em; }
+h2 { font-size: 1.7rem; line-height: 1.2; margin: 0 0 .4em; }
+h3 { font-size: 1.05rem; margin: 1.6em 0 .4em; }
+p { max-width: 34em; margin: 0 0 1em; }
+a { color: inherit; }
+button { font: inherit; color: inherit; cursor: pointer; border: 0; }
+:focus-visible { outline: 3px solid var(--water); outline-offset: 2px; }
+.hidden { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
+.top { background: var(--maize); display: grid; grid-template-columns: 1fr auto; gap: 3rem; align-items: center; padding: 2.5rem max(5vw, calc((100vw - 1120px) / 2)); }
+.name { font-weight: 700; font-size: 1.25rem; }
+.note { font-size: .92rem; border-left: 4px solid var(--ink); padding-left: .8rem; }
+.phone { width: 270px; background: #1d2b30; border-radius: 34px 34px 48px 48px; padding: 22px 18px 26px; box-shadow: inset 0 0 0 3px #35474d; }
+.screen { background: #c5dba8; color: #15240f; height: 216px; border-radius: 8px; padding: .7rem .75rem; font-size: .9rem; line-height: 1.32; white-space: pre-line; overflow: auto; display: flex; flex-direction: column; }
+.screen p { margin: 0; }
+.typed, .closed { margin-top: auto !important; padding-top: .3rem; border-top: 1px solid #15240f; }
+.cursor { display: inline-block; width: .5em; height: 1em; background: currentColor; vertical-align: -2px; margin-left: 2px; }
+.call-keys, .keys { display: grid; gap: 8px; margin-top: 12px; }
+.call-keys { grid-template-columns: 1fr 1fr; }
+.keys { grid-template-columns: repeat(3, 1fr); }
+.phone button { min-height: 44px; border-radius: 10px; background: #4a5d64; color: #fff; font-weight: 700; }
+.phone button:active { transform: translateY(1px); }
+.phone .call { background: #23804a; } .phone .hang { background: #b3341f; }
+main { padding: 0 max(5vw, calc((100vw - 1120px) / 2)); }
+section { padding: 3.5rem 0; }
+.office { display: grid; grid-template-columns: 1.4fr 1fr; gap: 3rem; }
+svg { width: 100%; background: var(--sky); display: block; }
+svg line { stroke: #fff; stroke-width: 1.5; }
+svg text { font-size: 15px; text-anchor: middle; fill: var(--ink); }
+svg .axis { font-size: 11px; } svg .axis.start { text-anchor: start; }
+svg .town-name { font-weight: 700; }
+.town { fill: var(--ink); } .dry { fill: var(--dry); } svg .count { fill: #fff; font-weight: 700; } .water { fill: var(--water); }
+.key { font-size: .92rem; margin-top: .7rem; }
+.dot { display: inline-block; width: .8em; height: .8em; border-radius: 50%; margin: 0 .3em 0 0; } .dry-dot { background: var(--dry); }
+.drop { display: inline-block; width: .7em; height: 1em; background: none; fill: var(--water); vertical-align: -2px; margin: 0 .3em 0 1em; }
+.lists ul { list-style: none; margin: 0; padding: 0; }
+.lists li { display: flex; justify-content: space-between; gap: 1rem; padding: .45rem 0; border-bottom: 1px solid #c4d3cc; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: .6rem .8rem .6rem 0; border-bottom: 1px solid #c4d3cc; }
+.num { text-align: right; font-variant-numeric: tabular-nums; }
+td button, footer button { background: var(--leaf); color: #fff; padding: .45rem 1rem; min-height: 40px; border-radius: 6px; }
+.gone td:not(:last-child) { text-decoration: line-through; color: #5d7369; } .gone button { background: #5d7369; }
+td:last-child { text-align: right; }
+footer { background: var(--ink); color: #fff; padding: 1.8rem max(5vw, calc((100vw - 1120px) / 2)); display: flex; flex-wrap: wrap; gap: 1rem; justify-content: space-between; align-items: center; }
+footer p { margin: 0; }
+@media (max-width: 820px) { .top, .office { grid-template-columns: 1fr; } .phone { justify-self: center; } .office { gap: 1rem; } section { padding: 2.4rem 0; } .near { display: none; } th, td { padding-right: .6rem; font-size: .95rem; } }
