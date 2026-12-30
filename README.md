@@ -37,7 +37,7 @@ You need Node 22.18 or newer.
 cd web
 npm install
 npm run dev     # the website
-npm test        # 9 tests for the menu, distances and advice
+npm test        # 9 tests: menu, distances and advice
 ```
 
 To run the server, copy `.env.example` to `server/.env`, fill it in, then:
